@@ -1,6 +1,6 @@
 {
     "name": "lingo-context",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "Chrome Extension for English/Japanese learners",
     "scripts": {
         "dev": "node scripts/hot-reload.js",

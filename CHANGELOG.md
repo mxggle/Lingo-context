@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.1] - 2027-01-01
+
+### Changes
+
+- Added the developer X profile to the extension popup footer.
+
 ## [2.0.0] - 2026-05-22
 
 ### Features
