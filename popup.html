@@ -311,7 +311,9 @@
 
     .footer-links {
       display: flex;
-      gap: 12px;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      min-width: 0;
     }
 
     footer a {
@@ -474,6 +476,7 @@
     <div class="footer-links">
       <a href="https://github.com/mxggle/Lingo-context" target="_blank" data-i18n="helpLink">Help</a>
       <a href="https://github.com/mxggle/Lingo-context/issues/new" target="_blank" data-i18n="feedbackLink">Feedback</a>
+      <a href="https://x.com/szyproto" target="_blank" rel="noopener noreferrer">X (@szyproto)</a>
     </div>
     <span id="versionDisplay"></span>
   </footer>
