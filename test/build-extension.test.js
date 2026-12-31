@@ -7,7 +7,7 @@ const {
   patchConfigForProduction,
   patchBackgroundForProduction,
   validateProductionBuild
-} = require('../build-extension');
+} = require('../scripts/build-extension');
 
 test('checked-in extension manifest does not request localhost access', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'manifest.json'), 'utf8'));
